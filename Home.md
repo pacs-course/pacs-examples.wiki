@@ -1,1 +1,1 @@
-Welcome to the pacs-examples wiki!
+# The examples for the Course Advanced Programming for Scientific Computing (aka PACS) of Politecnico di Milano
